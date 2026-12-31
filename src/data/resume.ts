@@ -160,12 +160,12 @@ export const resumeData: ResumeData = {
       bullets: [
         [
           {
-            text: 'Built a multimodal depression screening system integrating text, audio, and facial features using deep learning models.',
+            text: 'Built a multimodal depression screening system on the DAIC-WOZ clinical interview dataset, fusing Wav2Vec2 speech, OpenFace facial action units, and Sentence-BERT text features in a model-level fusion network.',
           },
         ],
         [
           {
-            text: 'Combined multiple modalities into a unified pipeline to improve robustness of mental-health risk detection.',
+            text: 'Evaluated with leave-one-subject-out cross-validation (about 70% accuracy), and improved minority-class recall using SMOTE, focal loss, and threshold tuning.',
           },
         ],
       ],
@@ -191,8 +191,10 @@ export const resumeData: ResumeData = {
       context: 'Academic Project',
       bullets: [
         [
+          { text: 'Implemented a ' },
+          { text: 'deep learning', bold: true },
           {
-            text: 'Implemented a deep learning (TensorFlow/Keras) autoencoder to remove noise from MNIST and Fashion-MNIST image datasets.',
+            text: ' (TensorFlow/Keras) autoencoder to remove noise from MNIST and Fashion-MNIST image datasets.',
           },
         ],
         [
