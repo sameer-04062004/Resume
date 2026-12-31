@@ -1,6 +1,8 @@
 # Muhammad Sameer — Resume (React + Tailwind CSS)
 
-A single-page, print-ready, ATS-friendly web version of Muhammad Sameer's resume built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**, ready to deploy on **Vercel**.
+**Live Demo:** [https://m-sameer-resume.vercel.app/](https://m-sameer-resume.vercel.app/)
+
+A single-page, print-ready, ATS-friendly web version of Muhammad Sameer's resume built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**, deployed on **Vercel**.
 
 ## Features
 
